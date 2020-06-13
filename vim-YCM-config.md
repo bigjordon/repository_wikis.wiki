@@ -115,3 +115,12 @@ chmod +x llvm.sh
 sudo ./llvm.sh <version number>
 ./llvm.sh 9
 ```
+
+==========
+
+clickhouse
+
+YCM generator use clang fake compile to generate ycm config
+support cmake but not support ninja
+
+change clickhouse Preload.cmake comment set(CMAKE_GENERATOR "Ninja" CACHE INTERNAL "" FORCE)
